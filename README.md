@@ -46,7 +46,7 @@ Curiosity tends to follow me everywhere.
 
 Some of my project repositories are currently private while I work through academic and collaborative publication requirements.  
 
-## My technical toolbox
+## My Technical Toolbox:
 
 **Languages:** Python, R, SQL, C++, TypeScript, JavaScript, Java, C, MATLAB, LabVIEW
 
