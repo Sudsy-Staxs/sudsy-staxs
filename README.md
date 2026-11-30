@@ -1,10 +1,10 @@
 # Hi, I'm Sidney! 
 
-**I like making complex data make sense.**
+I like making complex data make sense.
 
-I'm a Computer Science degree candidate at the University of Texas at Arlington with a particular interest in data science, applied artificial intelligence, statistical modeling, and operations research.
+I'm a Computer Science degree candidate at the University of Texas at Arlington with an interest in data science, applied artificial intelligence, statistical modeling, and operations research.
 
-I'm a naturally curious person who enjoys figuring out the *why* behind things. I love exploring data, identifying patterns, asking questions, and finding creative solutions to problems.
+I'm a naturally curious person who enjoys figuring out the why behind things. I love exploring data, identifying patterns, asking questions, and finding creative solutions to problems.
 
 I'm just as interested in understanding why a model fails as I am in understanding why it succeeds. Sometimes the most interesting discoveries come from things not going according to plan.
 
@@ -16,11 +16,11 @@ I'm just as interested in understanding why a model fails as I am in understandi
 - Develop software that solves practical, everyday problems.
 - Collaborate with others to turn ideas into working solutions.
 
-I also enjoy technical leadership, mentoring, and creating environments where people feel comfortable asking questions and learning from one another.
+I also enjoy technical leadership, mentoring, and creating/participating in environments where people feel comfortable asking questions and learning from one another.
 
-## Beyond the keyboard
+## Other Neat Things About Me:
 
-When I'm not staring at a dataset or debugging something, you'll probably find me:
+When I'm not staring at a dataset or fighting code, you'll probably find me:
 
 - Playing Magic: The Gathering, particularly Commander, and tinkering with deck ideas.
 - Enjoying video games and Pokémon.
@@ -32,7 +32,7 @@ I especially enjoy projects that bring my hobbies and technical interests togeth
 
 Curiosity tends to follow me everywhere.
 
-## Things I've worked on
+## Cool Things I've worked on
 
 | Project | What I explored |
 |---|---|
@@ -44,15 +44,15 @@ Curiosity tends to follow me everywhere.
 | Statistical Modeling in R | Regression, clustering, and exploratory data analysis |
 | Command Hub | Building a more connected tabletop gaming experience |
 
-Some of my project repositories are currently private while I work through academic and collaborative publication requirements.
+Some of my project repositories are currently private while I work through academic and collaborative publication requirements.  
 
 ## My technical toolbox
 
-**Languages:** Python, R, SQL, C++, TypeScript, JavaScript
+**Languages:** Python, R, SQL, C++, TypeScript, JavaScript, Java, C, MATLAB, LabVIEW
 
 **Data and machine learning:** NumPy, pandas, PyTorch, scikit-learn, SciPy, ggplot2
 
-**Development and optimization:** Git, React Native, Supabase, Gurobi, Unity
+**Development and optimization:** Git, Gurobi, Unity
 
 I'm always looking for opportunities to learn something new. I don't expect to know everything, but I enjoy the process of figuring things out.
 
@@ -64,4 +64,4 @@ I'm also always happy to talk about interesting datasets, unusual projects, or a
 
 [LinkedIn](https://www.linkedin.com/in/sidney-ramos-376751339)
 
-Thanks for taking a little time to get to know me!
+Thanks for taking a little time to get to know me!  Have a good one!
