@@ -8,7 +8,7 @@ I'm a naturally curious person who enjoys figuring out the why behind things. I 
 
 I'm just as interested in understanding why a model fails as I am in understanding why it succeeds. Sometimes the most interesting discoveries come from things not going according to plan.
 
-## A little about what I do
+## A Little About What I Do:
 
 - Explore data through statistical analysis and predictive modeling.
 - Build, train, and evaluate machine learning models.
@@ -32,7 +32,7 @@ I especially enjoy projects that bring my hobbies and technical interests togeth
 
 Curiosity tends to follow me everywhere.
 
-## Cool Things I've worked on
+## Cool Things I've Worked On:
 
 | Project | What I explored |
 |---|---|
