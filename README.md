@@ -1,5 +1,7 @@
 # Hi, I'm Sidney! 
 
+You might also know me as SudsyStaxx
+
 I like making complex data make sense.
 
 I'm a Computer Science degree candidate at the University of Texas at Arlington with an interest in data science, applied artificial intelligence, statistical modeling, and operations research.
