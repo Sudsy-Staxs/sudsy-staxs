@@ -1,6 +1,6 @@
 # Hi, I'm Sidney! 
 
-You might also know me as SudsyStaxx
+You might also know me as SudsyStaxx.
 
 I like making complex data make sense.
 
