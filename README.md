@@ -4,11 +4,11 @@ You might also know me as SudsyStaxx.
 
 I like making complex data make sense.
 
-I'm a Computer Science degree candidate at the University of Texas at Arlington with an interest in data science, applied artificial intelligence, statistical modeling, and operations research.
+I'm currently finishing my Computer Science degree at the University of Texas at Arlington. My interests include data science, applied artificial intelligence, statistical modeling, and operations research.
 
-I'm a naturally curious person who enjoys figuring out the why behind things. I love exploring data, identifying patterns, asking questions, and finding creative solutions to problems.
+I'm a naturally curious person who enjoys figuring out the why behind things. I love finding patterns in data, exploring mathematical concepts, taking things apart, and occasionally making things more complicated than they need to be just because I want to see if I can.
 
-I'm just as interested in understanding why a model fails as I am in understanding why it succeeds. Sometimes the most interesting discoveries come from things not going according to plan.
+Sometimes things work. Sometimes they don't. Either way, I usually learn *something* interesting.
 
 ## A Little About What I Do:
 
