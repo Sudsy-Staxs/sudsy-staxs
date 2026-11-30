@@ -56,6 +56,8 @@ Some of my project repositories are currently private while I work through acade
 
 **Development and optimization:** Git, Gurobi, Unity
 
+**AI-assisted development:** Claude Code, OpenAI Codex
+
 I'm always looking for opportunities to learn something new. I don't expect to know everything, but I enjoy the process of figuring things out.
 
 ## Let's connect
